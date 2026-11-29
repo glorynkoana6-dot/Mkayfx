@@ -1,38 +1,6 @@
 {
   "trades": [
     {
-      "id": "BTCUSD-1790681434",
-      "symbol": "BTCUSD",
-      "signal": "BUY",
-      "grade": "B+",
-      "confidence": 84,
-      "setup_type": "CONFLUENCE",
-      "entry": 84076.01,
-      "sl": 83971.75,
-      "tp": 84284.53,
-      "opened_at": "2026-09-29T11:30:34.347711+00:00",
-      "opened_candle_time": "2026-09-29 11:25:00",
-      "status": "WIN",
-      "r_result": 2.0,
-      "closed_at": "2026-09-29 11:45:00"
-    },
-    {
-      "id": "XAUUSD-1790683238",
-      "symbol": "XAUUSD",
-      "signal": "BUY",
-      "grade": "B",
-      "confidence": 76,
-      "setup_type": "FVG CONTINUATION",
-      "entry": 4153.46,
-      "sl": 4148.13,
-      "tp": 4164.12,
-      "opened_at": "2026-09-29T12:00:38.433092+00:00",
-      "opened_candle_time": "2026-09-29 11:55:00",
-      "status": "WIN",
-      "r_result": 2.0,
-      "closed_at": "2026-09-29 14:00:00"
-    },
-    {
       "id": "GBPUSD-1790686186",
       "symbol": "GBPUSD",
       "signal": "SELL",
@@ -8038,14 +8006,46 @@
       "tp": 3654.97,
       "opened_at": "2026-11-28T22:39:30.687027+00:00",
       "opened_candle_time": "2026-11-28 22:35:00",
+      "status": "EXPIRED",
+      "r_result": 0.0,
+      "closed_at": "2026-11-29 03:10:00",
+      "close_price": 3654.59
+    },
+    {
+      "id": "EURUSD-1795922134",
+      "symbol": "EURUSD",
+      "signal": "SELL",
+      "grade": "A+",
+      "confidence": 97,
+      "setup_type": "LIQUIDITY REVERSAL",
+      "entry": 1.09394,
+      "sl": 1.09466,
+      "tp": 1.0925,
+      "opened_at": "2026-11-29T03:15:34.925566+00:00",
+      "opened_candle_time": "2026-11-29 03:10:00",
+      "status": "OPEN",
+      "r_result": null
+    },
+    {
+      "id": "GBPUSD-1795922134",
+      "symbol": "GBPUSD",
+      "signal": "SELL",
+      "grade": "A",
+      "confidence": 91,
+      "setup_type": "RANGE SETUP",
+      "entry": 1.30988,
+      "sl": 1.31003,
+      "tp": 1.30958,
+      "opened_at": "2026-11-29T03:15:34.925606+00:00",
+      "opened_candle_time": "2026-11-29 03:10:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
     "XAUUSD": "BUY",
-    "EURUSD": "BUY",
-    "GBPUSD": "WAIT",
+    "EURUSD": "SELL",
+    "GBPUSD": "SELL",
     "BTCUSD": "BUY"
   }
 }
