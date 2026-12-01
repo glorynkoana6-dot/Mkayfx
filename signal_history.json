@@ -1,38 +1,6 @@
 {
   "trades": [
     {
-      "id": "EURUSD-1790694601",
-      "symbol": "EURUSD",
-      "signal": "SELL",
-      "grade": "A+",
-      "confidence": 97,
-      "setup_type": "BREAKOUT",
-      "entry": 1.13353,
-      "sl": 1.13408,
-      "tp": 1.13244,
-      "opened_at": "2026-09-29T15:10:01.326769+00:00",
-      "opened_candle_time": "2026-09-29 15:05:00",
-      "status": "WIN",
-      "r_result": 2.0,
-      "closed_at": "2026-09-29 16:45:00"
-    },
-    {
-      "id": "XAUUSD-1790695769",
-      "symbol": "XAUUSD",
-      "signal": "SELL",
-      "grade": "B+",
-      "confidence": 85,
-      "setup_type": "BREAKOUT",
-      "entry": 4150.62,
-      "sl": 4159.03,
-      "tp": 4133.79,
-      "opened_at": "2026-09-29T15:29:29.556740+00:00",
-      "opened_candle_time": "2026-09-29 15:25:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-09-29 15:35:00"
-    },
-    {
       "id": "XAUUSD-1790698724",
       "symbol": "XAUUSD",
       "signal": "SELL",
@@ -8039,14 +8007,45 @@
       "tp": 3669.19,
       "opened_at": "2026-11-30T11:27:36.531776+00:00",
       "opened_candle_time": "2026-11-30 11:25:00",
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-11-30 15:55:00"
+    },
+    {
+      "id": "XAUUSD-1796084147",
+      "symbol": "XAUUSD",
+      "signal": "SELL",
+      "grade": "B+",
+      "confidence": 83,
+      "setup_type": "FVG CONTINUATION",
+      "entry": 3613.6,
+      "sl": 3621.49,
+      "tp": 3597.82,
+      "opened_at": "2026-12-01T00:15:47.652834+00:00",
+      "opened_candle_time": "2026-12-01 00:10:00",
+      "status": "OPEN",
+      "r_result": null
+    },
+    {
+      "id": "GBPUSD-1796084147",
+      "symbol": "GBPUSD",
+      "signal": "BUY",
+      "grade": "B",
+      "confidence": 78,
+      "setup_type": "LIQUIDITY REVERSAL",
+      "entry": 1.30425,
+      "sl": 1.30397,
+      "tp": 1.3048,
+      "opened_at": "2026-12-01T00:15:47.652893+00:00",
+      "opened_candle_time": "2026-12-01 00:10:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "BUY",
-    "EURUSD": "SELL",
-    "GBPUSD": "SELL",
+    "XAUUSD": "SELL",
+    "EURUSD": "WAIT",
+    "GBPUSD": "BUY",
     "BTCUSD": "WAIT"
   }
 }
