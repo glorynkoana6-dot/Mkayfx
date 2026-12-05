@@ -8006,8 +8006,10 @@
       "tp": 3790.13,
       "opened_at": "2026-12-05T07:55:11.391559+00:00",
       "opened_candle_time": "2026-12-05 07:50:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "EXPIRED",
+      "r_result": 0.38,
+      "closed_at": "2026-12-05 16:40:00",
+      "close_price": 3790.42
     },
     {
       "id": "GBPUSD-1796457311",
@@ -8021,8 +8023,9 @@
       "tp": 1.2979,
       "opened_at": "2026-12-05T07:55:11.391591+00:00",
       "opened_candle_time": "2026-12-05 07:50:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-05 08:25:00"
     },
     {
       "id": "BTCUSD-1796457311",
@@ -8036,14 +8039,15 @@
       "tp": 45259.18,
       "opened_at": "2026-12-05T07:55:11.391618+00:00",
       "opened_candle_time": "2026-12-05 07:50:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-05 08:45:00"
     }
   ],
   "last_signal": {
     "XAUUSD": "SELL",
     "EURUSD": "WAIT",
     "GBPUSD": "SELL",
-    "BTCUSD": "BUY"
+    "BTCUSD": "WAIT"
   }
 }
