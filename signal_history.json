@@ -1,54 +1,6 @@
 {
   "trades": [
     {
-      "id": "BTCUSD-1790732424",
-      "symbol": "BTCUSD",
-      "signal": "SELL",
-      "grade": "A+",
-      "confidence": 97,
-      "setup_type": "FVG CONTINUATION",
-      "entry": 83356.0,
-      "sl": 83485.63,
-      "tp": 83096.75,
-      "opened_at": "2026-09-30T01:40:24.591524+00:00",
-      "opened_candle_time": "2026-09-30 01:35:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-09-30 01:50:00"
-    },
-    {
-      "id": "EURUSD-1790733445",
-      "symbol": "EURUSD",
-      "signal": "SELL",
-      "grade": "B+",
-      "confidence": 83,
-      "setup_type": "CONFLUENCE",
-      "entry": 1.1336,
-      "sl": 1.13399,
-      "tp": 1.13281,
-      "opened_at": "2026-09-30T01:57:25.214755+00:00",
-      "opened_candle_time": "2026-09-30 01:55:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-09-30 02:20:00"
-    },
-    {
-      "id": "XAUUSD-1790736539",
-      "symbol": "XAUUSD",
-      "signal": "BUY",
-      "grade": "B",
-      "confidence": 78,
-      "setup_type": "BREAKOUT",
-      "entry": 4182.27,
-      "sl": 4177.02,
-      "tp": 4192.77,
-      "opened_at": "2026-09-30T02:48:59.020743+00:00",
-      "opened_candle_time": "2026-09-30 02:45:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-09-30 03:30:00"
-    },
-    {
       "id": "EURUSD-1790736539",
       "symbol": "EURUSD",
       "signal": "SELL",
@@ -8024,8 +7976,9 @@
       "tp": 3794.03,
       "opened_at": "2026-12-06T20:53:57.390907+00:00",
       "opened_candle_time": "2026-12-06 20:50:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-06 21:10:00"
     },
     {
       "id": "EURUSD-1796590437",
@@ -8039,14 +7992,60 @@
       "tp": 1.08398,
       "opened_at": "2026-12-06T20:53:57.390934+00:00",
       "opened_candle_time": "2026-12-06 20:50:00",
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-07 01:40:00"
+    },
+    {
+      "id": "XAUUSD-1796609521",
+      "symbol": "XAUUSD",
+      "signal": "SELL",
+      "grade": "C",
+      "confidence": 71,
+      "setup_type": "TREND CONTINUATION",
+      "entry": 3770.73,
+      "sl": 3786.16,
+      "tp": 3739.88,
+      "opened_at": "2026-12-07T02:12:01.205617+00:00",
+      "opened_candle_time": "2026-12-07 02:10:00",
+      "status": "OPEN",
+      "r_result": null
+    },
+    {
+      "id": "EURUSD-1796609521",
+      "symbol": "EURUSD",
+      "signal": "SELL",
+      "grade": "A",
+      "confidence": 91,
+      "setup_type": "RANGE SETUP",
+      "entry": 1.08199,
+      "sl": 1.08254,
+      "tp": 1.0809,
+      "opened_at": "2026-12-07T02:12:01.205661+00:00",
+      "opened_candle_time": "2026-12-07 02:10:00",
+      "status": "OPEN",
+      "r_result": null
+    },
+    {
+      "id": "GBPUSD-1796609521",
+      "symbol": "GBPUSD",
+      "signal": "SELL",
+      "grade": "A",
+      "confidence": 91,
+      "setup_type": "RANGE SETUP",
+      "entry": 1.29808,
+      "sl": 1.29853,
+      "tp": 1.29718,
+      "opened_at": "2026-12-07T02:12:01.205699+00:00",
+      "opened_candle_time": "2026-12-07 02:10:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "BUY",
-    "EURUSD": "BUY",
-    "GBPUSD": "WAIT",
+    "XAUUSD": "SELL",
+    "EURUSD": "SELL",
+    "GBPUSD": "SELL",
     "BTCUSD": "BUY"
   }
 }
