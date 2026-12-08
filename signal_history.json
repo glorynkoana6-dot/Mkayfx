@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "BTCUSD-1790746297",
-      "symbol": "BTCUSD",
-      "signal": "BUY",
-      "grade": "B",
-      "confidence": 78,
-      "setup_type": "BREAKOUT",
-      "entry": 83448.2,
-      "sl": 83342.73,
-      "tp": 83659.14,
-      "opened_at": "2026-09-30T05:31:37.019571+00:00",
-      "opened_candle_time": "2026-09-30 05:30:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-09-30 05:55:00"
-    },
-    {
       "id": "XAUUSD-1790749284",
       "symbol": "XAUUSD",
       "signal": "BUY",
@@ -8008,8 +7992,9 @@
       "tp": 3797.77,
       "opened_at": "2026-12-08T11:19:49.911413+00:00",
       "opened_candle_time": "2026-12-08 11:15:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-08 14:10:00"
     },
     {
       "id": "GBPUSD-1796728789",
@@ -8023,8 +8008,9 @@
       "tp": 1.30179,
       "opened_at": "2026-12-08T11:19:49.911469+00:00",
       "opened_candle_time": "2026-12-08 11:15:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-08 14:10:00"
     },
     {
       "id": "BTCUSD-1796728789",
@@ -8038,14 +8024,30 @@
       "tp": 48281.24,
       "opened_at": "2026-12-08T11:19:49.911517+00:00",
       "opened_candle_time": "2026-12-08 11:15:00",
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-08 14:10:00"
+    },
+    {
+      "id": "BTCUSD-1796768922",
+      "symbol": "BTCUSD",
+      "signal": "SELL",
+      "grade": "C",
+      "confidence": 68,
+      "setup_type": "FVG CONTINUATION",
+      "entry": 47362.99,
+      "sl": 47489.38,
+      "tp": 47110.21,
+      "opened_at": "2026-12-08T22:28:42.815302+00:00",
+      "opened_candle_time": "2026-12-08 22:25:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "BUY",
+    "XAUUSD": "WAIT",
     "EURUSD": "WAIT",
     "GBPUSD": "BUY",
-    "BTCUSD": "BUY"
+    "BTCUSD": "SELL"
   }
 }
