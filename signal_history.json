@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "EURUSD-1790818578",
-      "symbol": "EURUSD",
-      "signal": "BUY",
-      "grade": "B+",
-      "confidence": 81,
-      "setup_type": "RANGE SETUP",
-      "entry": 1.13354,
-      "sl": 1.13321,
-      "tp": 1.13419,
-      "opened_at": "2026-10-01T01:36:18.245748+00:00",
-      "opened_candle_time": "2026-10-01 01:30:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-01 01:45:00"
-    },
-    {
       "id": "GBPUSD-1790818578",
       "symbol": "GBPUSD",
       "signal": "BUY",
@@ -8007,8 +7991,9 @@
       "tp": 3718.95,
       "opened_at": "2026-12-17T19:06:29.272646+00:00",
       "opened_candle_time": "2026-12-17 19:05:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-17 21:05:00"
     },
     {
       "id": "EURUSD-1797534389",
@@ -8022,8 +8007,9 @@
       "tp": 1.07205,
       "opened_at": "2026-12-17T19:06:29.272683+00:00",
       "opened_candle_time": "2026-12-17 19:05:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-17 19:35:00"
     },
     {
       "id": "GBPUSD-1797534389",
@@ -8037,12 +8023,28 @@
       "tp": 1.27835,
       "opened_at": "2026-12-17T19:06:29.272710+00:00",
       "opened_candle_time": "2026-12-17 19:05:00",
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-17 19:20:00"
+    },
+    {
+      "id": "XAUUSD-1797547509",
+      "symbol": "XAUUSD",
+      "signal": "SELL",
+      "grade": "B",
+      "confidence": 79,
+      "setup_type": "TREND CONTINUATION",
+      "entry": 3686.67,
+      "sl": 3689.42,
+      "tp": 3681.19,
+      "opened_at": "2026-12-17T22:45:09.833873+00:00",
+      "opened_candle_time": "2026-12-17 22:40:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "BUY",
+    "XAUUSD": "SELL",
     "EURUSD": "BUY",
     "GBPUSD": "BUY",
     "BTCUSD": "WAIT"
