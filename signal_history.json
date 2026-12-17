@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "EURUSD-1790784563",
-      "symbol": "EURUSD",
-      "signal": "SELL",
-      "grade": "A+",
-      "confidence": 97,
-      "setup_type": "BREAKOUT",
-      "entry": 1.13376,
-      "sl": 1.13446,
-      "tp": 1.13236,
-      "opened_at": "2026-09-30T16:09:23.450483+00:00",
-      "opened_candle_time": "2026-09-30 16:05:00",
-      "status": "WIN",
-      "r_result": 2.0,
-      "closed_at": "2026-09-30 19:45:00"
-    },
-    {
       "id": "BTCUSD-1790784563",
       "symbol": "BTCUSD",
       "signal": "BUY",
@@ -8008,8 +7992,9 @@
       "tp": 3653.42,
       "opened_at": "2026-12-16T19:40:10.678924+00:00",
       "opened_candle_time": "2026-12-16 19:35:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-16 20:50:00"
     },
     {
       "id": "EURUSD-1797450010",
@@ -8023,8 +8008,9 @@
       "tp": 1.06593,
       "opened_at": "2026-12-16T19:40:10.678957+00:00",
       "opened_candle_time": "2026-12-16 19:35:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-16 20:35:00"
     },
     {
       "id": "BTCUSD-1797450010",
@@ -8038,13 +8024,29 @@
       "tp": 44075.13,
       "opened_at": "2026-12-16T19:40:10.678988+00:00",
       "opened_candle_time": "2026-12-16 19:35:00",
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-16 21:25:00"
+    },
+    {
+      "id": "EURUSD-1797469397",
+      "symbol": "EURUSD",
+      "signal": "BUY",
+      "grade": "B",
+      "confidence": 78,
+      "setup_type": "RANGE SETUP",
+      "entry": 1.06744,
+      "sl": 1.06709,
+      "tp": 1.06815,
+      "opened_at": "2026-12-17T01:03:17.139543+00:00",
+      "opened_candle_time": "2026-12-17 01:00:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
     "XAUUSD": "BUY",
-    "EURUSD": "SELL",
+    "EURUSD": "BUY",
     "GBPUSD": "WAIT",
     "BTCUSD": "BUY"
   }
