@@ -1,38 +1,6 @@
 {
   "trades": [
     {
-      "id": "XAUUSD-1790931477",
-      "symbol": "XAUUSD",
-      "signal": "BUY",
-      "grade": "C",
-      "confidence": 65,
-      "setup_type": "FVG CONTINUATION",
-      "entry": 4184.49,
-      "sl": 4178.44,
-      "tp": 4196.6,
-      "opened_at": "2026-10-02T08:57:57.413996+00:00",
-      "opened_candle_time": "2026-10-02 08:55:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-02 10:10:00"
-    },
-    {
-      "id": "XAUUSD-1790954863",
-      "symbol": "XAUUSD",
-      "signal": "SELL",
-      "grade": "A+",
-      "confidence": 97,
-      "setup_type": "BREAKOUT",
-      "entry": 4135.54,
-      "sl": 4147.76,
-      "tp": 4111.11,
-      "opened_at": "2026-10-02T15:27:43.860188+00:00",
-      "opened_candle_time": "2026-10-02 15:25:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-02 19:10:00"
-    },
-    {
       "id": "EURUSD-1790954863",
       "symbol": "EURUSD",
       "signal": "SELL",
@@ -8044,12 +8012,42 @@
       "r_result": 0.04,
       "closed_at": "2026-12-19 06:55:00",
       "close_price": 47063.76
+    },
+    {
+      "id": "EURUSD-1797685350",
+      "symbol": "EURUSD",
+      "signal": "BUY",
+      "grade": "A+",
+      "confidence": 96,
+      "setup_type": "FVG CONTINUATION",
+      "entry": 1.06692,
+      "sl": 1.06652,
+      "tp": 1.06773,
+      "opened_at": "2026-12-19T13:02:30.884493+00:00",
+      "opened_candle_time": "2026-12-19 13:00:00",
+      "status": "OPEN",
+      "r_result": null
+    },
+    {
+      "id": "GBPUSD-1797685350",
+      "symbol": "GBPUSD",
+      "signal": "BUY",
+      "grade": "B+",
+      "confidence": 81,
+      "setup_type": "RANGE SETUP",
+      "entry": 1.27713,
+      "sl": 1.27703,
+      "tp": 1.27732,
+      "opened_at": "2026-12-19T13:02:30.884519+00:00",
+      "opened_candle_time": "2026-12-19 13:00:00",
+      "status": "OPEN",
+      "r_result": null
     }
   ],
   "last_signal": {
     "XAUUSD": "WAIT",
-    "EURUSD": "WAIT",
-    "GBPUSD": "WAIT",
+    "EURUSD": "BUY",
+    "GBPUSD": "BUY",
     "BTCUSD": "BUY"
   }
 }
