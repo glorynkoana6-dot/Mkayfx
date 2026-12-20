@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "BTCUSD-1790994083",
-      "symbol": "BTCUSD",
-      "signal": "BUY",
-      "grade": "A",
-      "confidence": 89,
-      "setup_type": "FVG CONTINUATION",
-      "entry": 84669.05,
-      "sl": 84626.56,
-      "tp": 84754.03,
-      "opened_at": "2026-10-03T02:21:23.001032+00:00",
-      "opened_candle_time": "2026-10-03 02:20:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-03 02:50:00"
-    },
-    {
       "id": "EURUSD-1791015836",
       "symbol": "EURUSD",
       "signal": "BUY",
@@ -7993,8 +7977,10 @@
       "tp": 1.2769,
       "opened_at": "2026-12-19T23:20:20.190689+00:00",
       "opened_candle_time": "2026-12-19 23:15:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "EXPIRED",
+      "r_result": 0.08,
+      "closed_at": "2026-12-20 07:55:00",
+      "close_price": 1.27715
     },
     {
       "id": "XAUUSD-1797732288",
@@ -8008,8 +7994,10 @@
       "tp": 3654.44,
       "opened_at": "2026-12-20T02:04:48.437550+00:00",
       "opened_candle_time": "2026-12-20 02:00:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "EXPIRED",
+      "r_result": -0.44,
+      "closed_at": "2026-12-20 07:55:00",
+      "close_price": 3653.96
     },
     {
       "id": "EURUSD-1797732288",
@@ -8023,8 +8011,9 @@
       "tp": 1.06775,
       "opened_at": "2026-12-20T02:04:48.437587+00:00",
       "opened_candle_time": "2026-12-20 02:00:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-20 02:35:00"
     },
     {
       "id": "BTCUSD-1797732288",
@@ -8038,14 +8027,30 @@
       "tp": 46684.06,
       "opened_at": "2026-12-20T02:04:48.437621+00:00",
       "opened_candle_time": "2026-12-20 02:00:00",
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-20 02:25:00"
+    },
+    {
+      "id": "XAUUSD-1797753417",
+      "symbol": "XAUUSD",
+      "signal": "SELL",
+      "grade": "B",
+      "confidence": 73,
+      "setup_type": "RANGE SETUP",
+      "entry": 3653.96,
+      "sl": 3654.17,
+      "tp": 3653.53,
+      "opened_at": "2026-12-20T07:56:57.027965+00:00",
+      "opened_candle_time": "2026-12-20 07:55:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "BUY",
-    "EURUSD": "BUY",
+    "XAUUSD": "SELL",
+    "EURUSD": "WAIT",
     "GBPUSD": "WAIT",
-    "BTCUSD": "SELL"
+    "BTCUSD": "WAIT"
   }
 }
