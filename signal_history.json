@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "EURUSD-1791123875",
-      "symbol": "EURUSD",
-      "signal": "SELL",
-      "grade": "A",
-      "confidence": 91,
-      "setup_type": "CONFLUENCE",
-      "entry": 1.12535,
-      "sl": 1.12556,
-      "tp": 1.12494,
-      "opened_at": "2026-10-04T14:24:35.392672+00:00",
-      "opened_candle_time": "2026-10-04 14:20:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-04 18:05:00"
-    },
-    {
       "id": "GBPUSD-1791137734",
       "symbol": "GBPUSD",
       "signal": "BUY",
@@ -8026,8 +8010,9 @@
       "tp": 3647.38,
       "opened_at": "2026-12-21T06:25:50.496410+00:00",
       "opened_candle_time": "2026-12-21 06:20:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-21 08:00:00"
     },
     {
       "id": "BTCUSD-1797834350",
@@ -8041,14 +8026,30 @@
       "tp": 46202.2,
       "opened_at": "2026-12-21T06:25:50.496469+00:00",
       "opened_candle_time": "2026-12-21 06:20:00",
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-21 08:10:00"
+    },
+    {
+      "id": "GBPUSD-1797868555",
+      "symbol": "GBPUSD",
+      "signal": "SELL",
+      "grade": "A",
+      "confidence": 86,
+      "setup_type": "FVG CONTINUATION",
+      "entry": 1.27756,
+      "sl": 1.27836,
+      "tp": 1.27596,
+      "opened_at": "2026-12-21T15:55:55.105394+00:00",
+      "opened_candle_time": "2026-12-21 15:50:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "SELL",
+    "XAUUSD": "WAIT",
     "EURUSD": "BUY",
-    "GBPUSD": "BUY",
-    "BTCUSD": "BUY"
+    "GBPUSD": "SELL",
+    "BTCUSD": "WAIT"
   }
 }
