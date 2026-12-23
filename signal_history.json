@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "BTCUSD-1791299008",
-      "symbol": "BTCUSD",
-      "signal": "BUY",
-      "grade": "A+",
-      "confidence": 97,
-      "setup_type": "BREAKOUT",
-      "entry": 86660.84,
-      "sl": 86384.42,
-      "tp": 87213.67,
-      "opened_at": "2026-10-06T15:03:28.213554+00:00",
-      "opened_candle_time": "2026-10-06 15:00:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-06 15:20:00"
-    },
-    {
       "id": "EURUSD-1791330676",
       "symbol": "EURUSD",
       "signal": "SELL",
@@ -8010,8 +7994,9 @@
       "tp": 3602.51,
       "opened_at": "2026-12-22T22:29:36.395659+00:00",
       "opened_candle_time": "2026-12-22 22:25:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-22 23:00:00"
     },
     {
       "id": "GBPUSD-1797978576",
@@ -8025,8 +8010,9 @@
       "tp": 1.27789,
       "opened_at": "2026-12-22T22:29:36.395696+00:00",
       "opened_candle_time": "2026-12-22 22:25:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-22 23:00:00"
     },
     {
       "id": "BTCUSD-1797978576",
@@ -8040,14 +8026,30 @@
       "tp": 50072.8,
       "opened_at": "2026-12-22T22:29:36.395726+00:00",
       "opened_candle_time": "2026-12-22 22:25:00",
+      "status": "LOSS",
+      "r_result": -1.0,
+      "closed_at": "2026-12-22 22:30:00"
+    },
+    {
+      "id": "EURUSD-1797994088",
+      "symbol": "EURUSD",
+      "signal": "SELL",
+      "grade": "A+",
+      "confidence": 97,
+      "setup_type": "BREAKOUT",
+      "entry": 1.06908,
+      "sl": 1.0694,
+      "tp": 1.06843,
+      "opened_at": "2026-12-23T02:48:08.041911+00:00",
+      "opened_candle_time": "2026-12-23 02:45:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
     "XAUUSD": "BUY",
-    "EURUSD": "WAIT",
+    "EURUSD": "SELL",
     "GBPUSD": "SELL",
-    "BTCUSD": "BUY"
+    "BTCUSD": "WAIT"
   }
 }
