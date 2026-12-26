@@ -1,23 +1,6 @@
 {
   "trades": [
     {
-      "id": "XAUUSD-1791555973",
-      "symbol": "XAUUSD",
-      "signal": "BUY",
-      "grade": "B",
-      "confidence": 73,
-      "setup_type": "RANGE SETUP",
-      "entry": 4187.42,
-      "sl": 4178.29,
-      "tp": 4205.68,
-      "opened_at": "2026-10-09T14:26:13.090627+00:00",
-      "opened_candle_time": "2026-10-09 14:20:00",
-      "status": "EXPIRED",
-      "r_result": 0.89,
-      "closed_at": "2026-10-09 19:35:00",
-      "close_price": 4195.55
-    },
-    {
       "id": "EURUSD-1791555973",
       "symbol": "EURUSD",
       "signal": "SELL",
@@ -8045,6 +8028,22 @@
       "tp": 1.06978,
       "opened_at": "2026-12-25T20:30:38.859778+00:00",
       "opened_candle_time": "2026-12-25 20:25:00",
+      "status": "AMBIGUOUS",
+      "r_result": 0.0,
+      "closed_at": "2026-12-25 21:10:00"
+    },
+    {
+      "id": "GBPUSD-1798245053",
+      "symbol": "GBPUSD",
+      "signal": "SELL",
+      "grade": "A",
+      "confidence": 91,
+      "setup_type": "RANGE SETUP",
+      "entry": 1.27924,
+      "sl": 1.27996,
+      "tp": 1.27781,
+      "opened_at": "2026-12-26T00:30:53.695632+00:00",
+      "opened_candle_time": "2026-12-26 00:25:00",
       "status": "OPEN",
       "r_result": null
     }
@@ -8052,7 +8051,7 @@
   "last_signal": {
     "XAUUSD": "WAIT",
     "EURUSD": "SELL",
-    "GBPUSD": "WAIT",
-    "BTCUSD": "SELL"
+    "GBPUSD": "SELL",
+    "BTCUSD": "WAIT"
   }
 }
