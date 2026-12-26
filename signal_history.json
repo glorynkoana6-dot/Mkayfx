@@ -1,38 +1,6 @@
 {
   "trades": [
     {
-      "id": "EURUSD-1791555973",
-      "symbol": "EURUSD",
-      "signal": "SELL",
-      "grade": "C",
-      "confidence": 71,
-      "setup_type": "TREND CONTINUATION",
-      "entry": 1.11952,
-      "sl": 1.12006,
-      "tp": 1.11845,
-      "opened_at": "2026-10-09T14:26:13.090656+00:00",
-      "opened_candle_time": "2026-10-09 14:20:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-09 14:35:00"
-    },
-    {
-      "id": "EURUSD-1791574593",
-      "symbol": "EURUSD",
-      "signal": "BUY",
-      "grade": "C",
-      "confidence": 71,
-      "setup_type": "CONFLUENCE",
-      "entry": 1.12012,
-      "sl": 1.11979,
-      "tp": 1.12078,
-      "opened_at": "2026-10-09T19:36:33.787686+00:00",
-      "opened_candle_time": "2026-10-09 19:35:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-09 19:50:00"
-    },
-    {
       "id": "GBPUSD-1791574593",
       "symbol": "GBPUSD",
       "signal": "BUY",
@@ -8044,14 +8012,45 @@
       "tp": 1.27781,
       "opened_at": "2026-12-26T00:30:53.695632+00:00",
       "opened_candle_time": "2026-12-26 00:25:00",
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-26 00:30:00"
+    },
+    {
+      "id": "XAUUSD-1798266839",
+      "symbol": "XAUUSD",
+      "signal": "SELL",
+      "grade": "C",
+      "confidence": 68,
+      "setup_type": "RANGE SETUP",
+      "entry": 3639.68,
+      "sl": 3639.9,
+      "tp": 3639.24,
+      "opened_at": "2026-12-26T06:33:59.105020+00:00",
+      "opened_candle_time": "2026-12-26 06:30:00",
+      "status": "OPEN",
+      "r_result": null
+    },
+    {
+      "id": "BTCUSD-1798266839",
+      "symbol": "BTCUSD",
+      "signal": "SELL",
+      "grade": "C",
+      "confidence": 71,
+      "setup_type": "TREND CONTINUATION",
+      "entry": 48978.4,
+      "sl": 49074.13,
+      "tp": 48786.94,
+      "opened_at": "2026-12-26T06:33:59.105087+00:00",
+      "opened_candle_time": "2026-12-26 06:30:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "WAIT",
+    "XAUUSD": "SELL",
     "EURUSD": "SELL",
-    "GBPUSD": "SELL",
-    "BTCUSD": "WAIT"
+    "GBPUSD": "WAIT",
+    "BTCUSD": "SELL"
   }
 }
