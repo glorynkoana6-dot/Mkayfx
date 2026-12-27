@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "GBPUSD-1791659518",
-      "symbol": "GBPUSD",
-      "signal": "SELL",
-      "grade": "C",
-      "confidence": 71,
-      "setup_type": "RANGE SETUP",
-      "entry": 1.32302,
-      "sl": 1.32317,
-      "tp": 1.32271,
-      "opened_at": "2026-10-10T19:11:58.017337+00:00",
-      "opened_candle_time": "2026-10-10 19:10:00",
-      "status": "WIN",
-      "r_result": 2.0,
-      "closed_at": "2026-10-10 20:05:00"
-    },
-    {
       "id": "GBPUSD-1791681202",
       "symbol": "GBPUSD",
       "signal": "BUY",
@@ -8045,12 +8029,27 @@
       "status": "WIN",
       "r_result": 2.0,
       "closed_at": "2026-12-27 09:15:00"
+    },
+    {
+      "id": "GBPUSD-1798398799",
+      "symbol": "GBPUSD",
+      "signal": "BUY",
+      "grade": "C",
+      "confidence": 68,
+      "setup_type": "CONFLUENCE",
+      "entry": 1.28021,
+      "sl": 1.2788,
+      "tp": 1.28303,
+      "opened_at": "2026-12-27T19:13:19.930693+00:00",
+      "opened_candle_time": "2026-12-27 19:10:00",
+      "status": "OPEN",
+      "r_result": null
     }
   ],
   "last_signal": {
     "XAUUSD": "SELL",
-    "EURUSD": "SELL",
-    "GBPUSD": "SELL",
+    "EURUSD": "WAIT",
+    "GBPUSD": "BUY",
     "BTCUSD": "BUY"
   }
 }
