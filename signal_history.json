@@ -7994,8 +7994,10 @@
       "tp": 3640.16,
       "opened_at": "2026-12-26T18:22:40.125184+00:00",
       "opened_candle_time": "2026-12-26 18:20:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "EXPIRED",
+      "r_result": -0.11,
+      "closed_at": "2026-12-27 01:30:00",
+      "close_price": 3639.78
     },
     {
       "id": "EURUSD-1798309360",
@@ -8040,13 +8042,14 @@
       "tp": 49052.0,
       "opened_at": "2026-12-26T22:13:18.359540+00:00",
       "opened_candle_time": "2026-12-26 22:10:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-26 22:25:00"
     }
   ],
   "last_signal": {
-    "XAUUSD": "SELL",
-    "EURUSD": "BUY",
+    "XAUUSD": "WAIT",
+    "EURUSD": "WAIT",
     "GBPUSD": "BUY",
     "BTCUSD": "SELL"
   }
