@@ -1,22 +1,6 @@
 {
   "trades": [
     {
-      "id": "GBPUSD-1791727571",
-      "symbol": "GBPUSD",
-      "signal": "BUY",
-      "grade": "A",
-      "confidence": 89,
-      "setup_type": "TREND CONTINUATION",
-      "entry": 1.32362,
-      "sl": 1.32342,
-      "tp": 1.32401,
-      "opened_at": "2026-10-11T14:06:11.643402+00:00",
-      "opened_candle_time": "2026-10-11 14:00:00",
-      "status": "LOSS",
-      "r_result": -1.0,
-      "closed_at": "2026-10-11 14:10:00"
-    },
-    {
       "id": "EURUSD-1791744525",
       "symbol": "EURUSD",
       "signal": "SELL",
@@ -8026,8 +8010,9 @@
       "tp": 3587.3,
       "opened_at": "2026-12-28T02:35:46.733209+00:00",
       "opened_candle_time": "2026-12-28 02:30:00",
-      "status": "OPEN",
-      "r_result": null
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-28 03:50:00"
     },
     {
       "id": "EURUSD-1798425346",
@@ -8041,14 +8026,30 @@
       "tp": 1.0676,
       "opened_at": "2026-12-28T02:35:46.733264+00:00",
       "opened_candle_time": "2026-12-28 02:30:00",
+      "status": "WIN",
+      "r_result": 2.0,
+      "closed_at": "2026-12-28 04:05:00"
+    },
+    {
+      "id": "BTCUSD-1798453115",
+      "symbol": "BTCUSD",
+      "signal": "BUY",
+      "grade": "B+",
+      "confidence": 81,
+      "setup_type": "RANGE SETUP",
+      "entry": 48332.94,
+      "sl": 48237.73,
+      "tp": 48523.36,
+      "opened_at": "2026-12-28T10:18:35.780473+00:00",
+      "opened_candle_time": "2026-12-28 10:15:00",
       "status": "OPEN",
       "r_result": null
     }
   ],
   "last_signal": {
-    "XAUUSD": "SELL",
-    "EURUSD": "SELL",
-    "GBPUSD": "SELL",
-    "BTCUSD": "SELL"
+    "XAUUSD": "WAIT",
+    "EURUSD": "WAIT",
+    "GBPUSD": "WAIT",
+    "BTCUSD": "BUY"
   }
 }
